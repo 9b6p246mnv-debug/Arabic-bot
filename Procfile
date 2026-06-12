@@ -1,1 +1,1 @@
-worker: python arabic bot final.py
+worker: python bot.py
